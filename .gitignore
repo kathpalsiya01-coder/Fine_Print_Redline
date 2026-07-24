@@ -1,0 +1,21 @@
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Node (in case eval scripts ever get dependencies)
+node_modules/
+package-lock.json
+
+# Environment / secrets — never commit API keys
+.env
+.env.local
+
+# Logs
+*.log
+
+# Personal scratch notes, if any
+*.local.md

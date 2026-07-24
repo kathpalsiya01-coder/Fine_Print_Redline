@@ -1,0 +1,578 @@
+{
+  "policy_01_spotify": {
+    "url": "https://www.spotify.com/us/legal/privacy-policy/",
+    "clauses": [
+      {
+
+        "category": "data_sale",
+        "risk_label": "risky",
+        "quote": "This is also known as interest based advertising, targeted advertising, or what some states may define as, 'sharing or selling' for purposes of cross-context behavioural advertising.",
+        "source_location": "What is tailored advertising?"
+      },
+      {
+        "category": "vague_retention",
+        "risk_label": "standard",
+        "quote": "personal data you may input as part of search queries is deleted after 90 days",
+        "source_location": "Data that expires after a specific period of time"
+      },
+      {
+        "category": "vague_retention",
+        "risk_label": "risky",
+        "quote": "we keep some data for a longer time period but for very limited purposes",
+        "source_location": "Data retained for extended time periods for limited purposes"
+      }
+    ]
+  },
+
+  "policy_02_netflix_experience": {
+  "url": "https://www.netflixinyourneighbourhood.ca/privacy/",
+  "clauses": [
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "We do not sell personal information.",
+      "source_location": "California Consumer Privacy Act (CCPA) Privacy Notice"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "We might share your information among the Netflix family of companies (http://netflix.com/corporateinfo) as needed for data processing and storage, providing customer support, content development, and for other purposes described in the Use of Information Section of this document.",
+      "source_location": "Disclosure of Information"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "Experience Providers, the Netflix family of companies, an entity engaged in a business transfer, law enforcement, courts, governments and regulatory agencies.",
+      "source_location": "Categories of CCPA personal information disclosed for a business purpose"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "risky",
+      "quote": "We may retain information as required or permitted by applicable laws and regulations, including to fulfill the purposes described in these Terms.",
+      "source_location": "Collection and Use of Information"
+    },
+    {
+      "category": "broad_license",
+      "risk_label": "risky",
+      "quote": "the irrevocable, perpetual, worldwide, non-exclusive right to record, depict, and/or portray you and use, and grant to others the right, but not the obligation, to record, depict, and/or portray you and use, your actual or simulated likeness, name, photograph, voice, actions, etc. in connection with the development, production, distribution, exploitation, advertising, promotion and publicity of this Experience, in all media, now known and later devised, and all languages, formats, versions, and forms related to such Experience without compensation to you or any other individual, unless prohibited by law.",
+      "source_location": "Name and Likeness"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "risky",
+      "quote": "By using, visiting, or browsing the Experience, you accept and agree to these Terms. If you do not accept these Terms and/or any updates to these Terms, please do not use this Experience.",
+      "source_location": "Intended use of the Experience"
+    }
+  ]
+},
+
+"policy_03_instagram": {
+  "url": "https://privacycenter.instagram.com/policy",
+  "clauses": [
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "We share information we collect, infrastructure, systems and technology with the other Meta Companies.",
+      "source_location": "Using information from third parties for personalizing ads"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "Sharing your contact, profile or other information with third parties upon your request",
+      "source_location": "Sharing information with third parties at your request"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "We also share information with other in response to legal requests, to comply with applicable law or to prevent harm.",
+      "source_location": "Sharing information with law enforcement / legal requests"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "And if we sell or transfer all or part of our business to someone else, in some cases we'll give the new owner your information as part of that transaction, but only as the law allows.",
+      "source_location": "Business transfer clause"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "We don't sell any of your information to anyone, and we never will.",
+      "source_location": "How do we share information with third parties?"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "We share information we collect globally, both internally across our offices and data centers and externally with our partners, third parties and service providers.",
+      "source_location": "Transferring, storing or processing your information globally"
+    },
+    {
+      "category": "broad_license",
+      "risk_label": "risky",
+      "quote": "Develop and improve AI at Meta for Meta Products and for third parties.",
+      "source_location": "Developing and improving AI at Meta"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "risky",
+      "quote": "We decide how long we need information on a case-by-case basis.",
+      "source_location": "How long do we keep your information?"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "risky",
+      "quote": "In some instances and for specific reasons, we'll keep information for an extended period of time.",
+      "source_location": "How long do we keep your information?"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "standard",
+      "quote": "We'll notify you before we make material changes to this Policy. You'll have the opportunity to review the revised Policy before you choose to continue using our Products.",
+      "source_location": "How will you know the Policy has changed?"
+    }
+  ]
+},
+
+"policy_04_slack": {
+  "url": "https://slack.com/intl/en-in/privacy-policy",
+  "clauses": [
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "When Third-Party Services are enabled by a Customer or an Authorised User, Slack may share Information with Third-Party Services.",
+      "source_location": "How we share and disclose information → Third-Party Services"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "We may engage third-party companies or individuals as service providers or business partners to process Information and support our business. In this respect, depending on the Third-Party Service provided, Slack may share your Information.",
+      "source_location": "How we share and disclose information → Third-party service providers and partners"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "We may also share personal information (in the form of identifiers and Internet activity information) with third-party advertisers for the purposes of targeting advertisements on non-Slack websites, applications and services.",
+      "source_location": "California privacy rights"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "Slack does not sell (as such term is defined in the CCPA or otherwise) the personal information that we collect (and will not sell it without providing a right to opt out).",
+      "source_location": "California privacy rights"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "standard",
+      "quote": "If we make changes that materially alter your privacy rights, Slack will provide additional notice, such as via email or through the Services.",
+      "source_location": "Changes to this Privacy Policy"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "risky",
+      "quote": "Slack may retain Other Information pertaining to you for as long as necessary for the purposes described in this Privacy Policy.",
+      "source_location": "Data retention"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "standard",
+      "quote": "The Customer may customise its retention settings and, depending on the Services subscription, apply those customised settings at the Workspace level, channel level or other level.",
+      "source_location": "Data retention"
+    }
+  ]
+},
+
+"policy_05_canva": {
+  "url": "https://www.canva.com/policies/privacy-policy/",
+  "clauses": [
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "Canva may also share, sell or transfer your information to third parties in connection with or contemplation of (including as part of the due diligence process) any merger, acquisition, reorganization, financing, sale of assets, bankruptcy or insolvency event involving Canva or any portion of our assets, services or businesses.",
+      "source_location": "3(c) Sharing in connection with a merger, acquisition or reorganization"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "Canva may share certain information with our third party advertising partners, such as your email address, location, cookie information and information relating to your use of our Service, and allow partners to perform a match of your information against information from other third party networks or sites to serve ads.",
+      "source_location": "4. Advertising"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "Canva does not sell or rent the information we collect directly from you or about you from third parties with these third-party ad servers or ad networks for such parties' own marketing purposes.",
+      "source_location": "4. Advertising"
+    },
+    {
+      "category": "broad_license",
+      "risk_label": "risky",
+      "quote": "We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, including generating and storing that data as Memories, and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service.",
+      "source_location": "2. How we use your information → For Service improvement (including analytics and machine learning)"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "risky",
+      "quote": "Canva will retain your profile information and User Content for a commercially reasonable time, and for as long as we have a valid purpose to do so.",
+      "source_location": "8. How long we keep your information"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "standard",
+      "quote": "If we make any material changes to the way we collect, use, store and/or share your personal information, we will notify you on our website or by sending an email to the email address associated with your Canva account.",
+      "source_location": "13. Changes to this Policy"
+    }
+  ]
+},
+
+"policy_06_discord": {
+  "url": "https://discord.com/privacy",
+  "clauses": [
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "We don't sell your personal information. Our business is funded through subscriptions, paid products, and sponsored content, not based on selling your personal information to third parties.",
+      "source_location": "Summary / A little bit about Discord"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "We may disclose information if Discord is evaluating and/or engaging in a merger, acquisition, reorganization, bankruptcy, or sale, transfer, or change in ownership of Discord or any of its assets.",
+      "source_location": "How we disclose your information → Sale, Acquisition, or Transfer of Assets"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "We may provide information to our related companies, including parents, affiliates, subsidiaries, and other companies under common control and ownership.",
+      "source_location": "How we disclose your information → With our related companies"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "We may disclose information in response to a request for information if we believe disclosure is required by law, including meeting national security or law enforcement requirements.",
+      "source_location": "How we disclose your information → To comply with the law"
+    },
+    {
+      "category": "broad_license",
+      "risk_label": "risky",
+      "quote": "We may also use content posted in larger spaces to help us develop, improve, and power our services, including features that help you catch up on conversations and safety features that identify harmful content on the services.",
+      "source_location": "A little bit about Discord"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "risky",
+      "quote": "We retain personal information until we determine it is no longer needed for the processing purposes for which we collected or retain it or for legal compliance.",
+      "source_location": "Data retention"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "standard",
+      "quote": "We will update this Privacy Policy from time to time. We always indicate the date the last changes were published, and if changes are significant, we'll provide a more prominent notice as required by law, such as by emailing you or highlighting the changes within the services.",
+      "source_location": "Changes to this Privacy Policy"
+    }
+  ]
+},
+"policy_07_netflix_ads_b2b": {
+  "url": "https://advertising.netflix.com/en-us/article/terms-and-conditions",
+  "clauses": [
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "We do not sell or share personal information as defined under CCPA.",
+      "source_location": "CCPA Do Not Sell or Share My Personal Information"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "We might share your information among the Netflix family of companies (http://netflix.com/corporateinfo) as needed for data processing and storage, providing customer support, content development, and for other purposes described in the Collection and Use of Information Section of this document.",
+      "source_location": "Disclosure of Information"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "standard",
+      "quote": "We keep your personal information for no longer than is necessary for the purposes we collected it for, including to comply with any legal, accounting, or reporting requirements. In order to determine the retention period, we consider the amount, nature, and sensitivity of the information, the potential risk of harm from unauthorized use or sharing of your personal information, the purposes for which we use your personal information, whether we can achieve those purposes in other ways, and the applicable legal requirements.",
+      "source_location": "Data Retention"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "risky",
+      "quote": "By using, visiting, or browsing the Site, you accept and agree to these Terms. If you do not accept these Terms and/or any updates to these Terms, please do not use this Site.",
+      "source_location": "Intended Use of the Site"
+    }
+  ]
+},
+
+"policy_08_phonepe": {
+  "url": "https://www.phonepe.com/privacy-policy/",
+  "clauses": [
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "We may share your Personal Information with different categories of recipients such as business partners, service providers, sellers, logistic partners, merchants, Wealthbasket curators, PhonePe entities/subsidiaries, legally recognized authorities, regulatory bodies, governmental authorities, financial institutions, credit bureaus, non-banking financial companies, internal teams such as marketing, security, investigation team, etc.",
+      "source_location": "Information Sharing and Disclosures"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "if it is required by financial institutions or our business partners to determine your credit eligibility. Note that such financial institutions or business partners, including lending partners, may pull your information from credit bureaus for eligibility determination and risk assessment",
+      "source_location": "Information Sharing and Disclosures"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "should we (or our assets) plan to merge with, or be acquired by any business entity, or re-organization, amalgamation, restructuring of our business then with such other business entity",
+      "source_location": "Information Sharing and Disclosures"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "risky",
+      "quote": "we store Personal Information within India and retain it in accordance with applicable laws and for a period no longer than it is required for the purpose for which it was collected",
+      "source_location": "Storage and Retention"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "risky",
+      "quote": "We reserve the right, at our sole discretion, to change, modify, add, or remove portions of this Privacy Policy at any time without any prior written notice to you.",
+      "source_location": "Changes to Policy"
+    }
+  ]
+},
+"policy_09_uber_india_tou": {
+  "url": "https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=india",
+  "clauses": [
+    {
+      "category": "forced_arbitration",
+      "risk_label": "risky",
+      "quote": "Any dispute, conflict, claim or controversy arising out of or broadly in connection with or relating to the Services or these Terms, including those relating to its validity, its construction or its enforceability (any \"Dispute\") shall be first mandatorily submitted to mediation proceedings in terms of the Indian law. If such Dispute has not been settled within sixty (60) days after a request for mediation has been submitted under the Indian laws, such Dispute can be referred to and shall be exclusively and finally resolved by arbitration under the Arbitration and Conciliation Act, 1996.",
+      "source_location": "6. Governing Law; Arbitration"
+    },
+    {
+      "category": "broad_license",
+      "risk_label": "risky",
+      "quote": "By providing User Content to Uber, you grant Uber a worldwide, perpetual, irrevocable, transferrable, royalty-free license, with the right to sublicense, to use, copy, modify, create derivative works of, distribute, publicly display, publicly perform, and otherwise exploit in any manner such User Content in all formats and distribution channels now known or hereafter devised, without further notice to or consent from you, and without the requirement of payment to you or any other person or entity.",
+      "source_location": "2. The Services → User Provided Content"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "risky",
+      "quote": "Uber may amend the Terms related to the Services from time to time. Amendments will be effective upon Uber's posting of such updated Terms at this location or the amended policies or supplemental terms on the applicable Service. Your continued access or use of the Services after such posting constitutes your consent to be bound by the Terms, as amended.",
+      "source_location": "1. Contractual Relationship"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "You give your approval to Uber for it to assign or transfer these Terms in whole or in part, including to: (i) a subsidiary or affiliate; (ii) an acquirer of Uber's equity, business or assets; or (iii) a successor by merger.",
+      "source_location": "7. Other Provisions → General"
+    }
+  ]
+},
+"policy_10_spotify_tou": {
+  "url": "https://www.spotify.com/us/legal/end-user-agreement/",
+  "clauses": [
+    {
+      "category": "forced_arbitration",
+      "risk_label": "risky",
+      "quote": "You and Spotify agree that any Dispute between you and Spotify (whether based in contract, tort, statute, fraud, misrepresentation, or any other legal theory, and whether the claims arise during or after the termination of these Terms) will be determined by binding individual (not class) arbitration.",
+      "source_location": "6. Problems and Disputes → Dispute resolution and arbitration"
+    },
+    {
+      "category": "auto_renewal",
+      "risk_label": "standard",
+      "quote": "Paid Subscriptions continue indefinitely until cancelled. You will be billed on a recurring basis on the first day of each billing period... You may cancel your Paid Subscription at any time by logging into your Spotify account and following the prompts on the Account page.",
+      "source_location": "2. The Spotify Service Provided by Us → Payments and cancellation → Billing and cancellation"
+    },
+    {
+      "category": "broad_license",
+      "risk_label": "risky",
+      "quote": "you hereby grant to Spotify a non-exclusive, transferable, sublicensable, royalty-free, fully paid, irrevocable, worldwide license to reproduce, make available, perform and display, translate, modify, create derivative works from, distribute, and otherwise use any such User Content through any medium, whether alone or in combination with other Content or materials, in any manner and by any means, method or technology, whether now known or hereafter created, in connection with the Spotify Service.",
+      "source_location": "4. Content and Intellectual Property Rights → Licenses that you grant to us"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "standard",
+      "quote": "We may make changes to these Terms... by notifying you of such changes by any reasonable means, including by posting the revised Terms on the applicable Spotify Service (provided that, for material changes, we will seek to supplement such notice by email, an in-service pop-up message, or other prominent notice within the Spotify Service, or other means).",
+      "source_location": "7. About These Terms → Changes"
+    }
+  ]
+},
+"policy_11_github": {
+  "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+  "clauses": [
+    {
+      "category": "broad_license",
+      "risk_label": "risky",
+      "quote": "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates.",
+      "source_location": "D. User-Generated Content → 4. License Grant to Us"
+    },
+    {
+      "category": "broad_license",
+      "risk_label": "risky",
+      "quote": "By using automated means to access, collect, or otherwise use (\"Access\") any publicly accessible Content from the Service for the purpose of developing or training any commercially available artificial intelligence model, machine learning system, or similar technology (a \"Commercial AI System\"), you hereby waive any and all policies, terms, conditions, or contractual provisions governing products, services, websites or datasets you own or operate that would otherwise prohibit, restrict, or place conditions upon GitHub's Access to any publicly accessible data, information or content associated with your products or services.",
+      "source_location": "D. User-Generated Content → 9. Access Reciprocity"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "standard",
+      "quote": "We will notify our Users of material changes to this Agreement, such as price increases, at least 30 days prior to the change taking effect by posting a notice on our Website or sending email to the primary email address specified in your GitHub account.",
+      "source_location": "R. Changes to These Terms"
+    },
+    {
+      "category": "auto_renewal",
+      "risk_label": "risky",
+      "quote": "For monthly or yearly payment plans, the Service is billed in advance on a monthly or yearly basis respectively and is non-refundable. There will be no refunds or credits for partial months of service, downgrade refunds, or refunds for months unused with an open Account.",
+      "source_location": "L. Payment → 3. Billing Schedule; No Refunds"
+    },
+    {
+      "category": "auto_renewal",
+      "risk_label": "standard",
+      "quote": "You can cancel your Account at any time by going into your Settings in the global navigation bar at the top of the screen. The Account screen provides a simple, no questions asked cancellation link.",
+      "source_location": "M. Cancellation and Termination → 1. Account Cancellation"
+    }
+  ]
+},
+"policy_12_linkedin": {
+  "url": "https://www.linkedin.com/legal/privacy-policy",
+  "clauses": [
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "we may also share with our Affiliates, including Microsoft, your (1) publicly-shared content (such as your public LinkedIn posts) to provide or develop their services and (2) personal data to improve, provide or develop their advertising services.",
+      "source_location": "3.4 Related Services"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "Information inferred from data described above (e.g., using job titles from a profile to infer industry, seniority, and compensation bracket; using graduation dates to infer age or using first names or pronoun usage to infer gender; using your feed activity to infer your interests; or using device data to recognize you as a Member).",
+      "source_location": "2.4 Advertising"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "We do not share your personal data with any non-Affiliated third-party advertisers or ad networks except for: (i) hashed IDs or device identifiers (to the extent they are personal data in some countries); (ii) with your separate permission (e.g., in a lead generation form) or (iii) data already visible to any users of the Services.",
+      "source_location": "2.4 Advertising → Info to Ad Providers"
+    },
+    {
+      "category": "broad_license",
+      "risk_label": "risky",
+      "quote": "We may use your personal data to improve, develop, and provide products and Services, develop and train artificial intelligence (AI) models, develop, provide, and personalize our Services, and gain insights with the help of AI, automated systems, and inferences.",
+      "source_location": "2. How We Use Your Data"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "standard",
+      "quote": "We generally delete closed account information within 30 days of account closure, except as noted below.",
+      "source_location": "4.3 Account Closure"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "risky",
+      "quote": "We retain your personal data even after you have closed your account if reasonably necessary to comply with our legal obligations (including law enforcement requests), meet regulatory requirements, resolve disputes, maintain security, prevent fraud and abuse.",
+      "source_location": "4.3 Account Closure"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "standard",
+      "quote": "if we make material changes to it, we will provide notice through our Services, or by other means, to provide you the opportunity to review the changes before they become effective. If you object to any changes, you may close your account.",
+      "source_location": "Change"
+    }
+  ]
+},
+"policy_13_airbnb_tou": {
+  "url": "https://www.airbnb.com/help/article/2908",
+  "clauses": [
+    {
+      "category": "forced_arbitration",
+      "risk_label": "risky",
+      "quote": "You and Airbnb mutually agree that any dispute, claim or controversy arising out of or relating to these Terms or the applicability, breach, termination, validity, enforcement or interpretation thereof, or any use of the Airbnb Platform, Host Services, or any Content (collectively, \"Disputes\") will be settled by binding arbitration on an individual basis.",
+      "source_location": "25. United States Dispute Resolution and Arbitration Agreement → 25.4 Agreement to Arbitrate"
+    },
+    {
+      "category": "broad_license",
+      "risk_label": "risky",
+      "quote": "By providing Content, in whatever form and through whatever means, you grant Airbnb a non-exclusive, worldwide, royalty-free, sub-licensable and transferable license, for the term of the protection of the rights so licensed, to access, use, store, copy, modify, prepare derivative works of, distribute, publish, transmit, stream, broadcast, and otherwise exploit in any manner such Content to provide and/or promote the Airbnb Platform.",
+      "source_location": "9. Content"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "standard",
+      "quote": "We will provide you with notice of the proposed changes by email notifications, through the Airbnb Platform, messaging service, or any other contact method made available by us and selected by you at least thirty (30) days before the date they become effective. If the proposed changes to these Terms are material, you will be asked to explicitly accept the revised Terms.",
+      "source_location": "15. Modification of these Terms"
+    }
+  ]
+},
+"policy_14_zomato": {
+  "url": "https://www.zomato.com/privacy",
+  "clauses": [
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "To an actual or potential buyer or other successor in the event of a merger, divestiture, restructuring, reorganization, dissolution or other sale or transfer of some or all of Eternal assets, whether as a going concern or as part of bankruptcy, liquidation or similar proceeding, in which personal information held by Eternal about the users of our Services are among the assets transferred.",
+      "source_location": "How we share the information we collect → General Information Disclosures"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "We expressly reserve the right to combine information obtained from any third-party sources with the information we collect directly from you or automatically through your use of our Services. This combined information is used to update, expand, and analyze our records, identify potential new customers, provide tailored advertising and experiences.",
+      "source_location": "Information from Third Parties → Combining Information"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "risky",
+      "quote": "Copies and backups of your personal information may continue to remain in our backup storage used for recovery in case of contingencies, as well as for enforcing our legal rights and fraud / risk mitigation purposes.",
+      "source_location": "Your Information → Deletion"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "risky",
+      "quote": "These recordings and associated data may be retained for as long as reasonably necessary to fulfill the purposes outlined above, comply with legal obligations, enforce our agreements, or as otherwise required for our legitimate business needs.",
+      "source_location": "How we use the information we collect → Recording and Retention of Interactions"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "risky",
+      "quote": "We reserve the right to amend this Privacy Policy from time to time to reflect changes in the law, our data collection and processing practices, the features of our Services, or advances in technology... Your continued use of the Services following the posting of changes to this Privacy Policy will constitute your consent and acceptance of those changes.",
+      "source_location": "Miscellaneous → Policy amendments"
+    }
+  ]
+},
+"policy_15_reddit": {
+  "url": "https://www.redditinc.com/policies/privacy-policy",
+  "clauses": [
+    {
+      "category": "data_sale",
+      "risk_label": "standard",
+      "quote": "We don't sell your personal data to third parties, including data brokers.",
+      "source_location": "Introduction (TL;DR)"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "third-party ad serving and measurement providers who help us and advertisers serve relevant ads and measure the performance of ads (by disclosing information such as cookie IDs, your IP address, and/or a hashed version of your email; these third parties may combine that information with other information they already have about you to provide services to Reddit)",
+      "source_location": "How We Share Your Information → With our service providers"
+    },
+    {
+      "category": "data_sale",
+      "risk_label": "risky",
+      "quote": "LLM providers who help us compile and summarize public content for relevant search results on Reddit.",
+      "source_location": "How We Share Your Information → With our service providers"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "risky",
+      "quote": "We store the information we collect for as long as it is necessary for the purpose(s) for which we originally collected it. We may retain certain information for legitimate business purposes and/or if we believe doing so is in accordance with, or as required by, any applicable law.",
+      "source_location": "How We Protect Your Information"
+    },
+    {
+      "category": "vague_retention",
+      "risk_label": "standard",
+      "quote": "Except for the IP address used to create your account, Reddit will delete any IP addresses collected after 100 days.",
+      "source_location": "Information We Collect As You Use Our Services → Logs Data"
+    },
+    {
+      "category": "unilateral_change",
+      "risk_label": "standard",
+      "quote": "If the changes, in our sole discretion, are material, we may also notify you by sending an email to the address associated with your account (if you have chosen to provide a verified email address) or by otherwise providing notice through our Services.",
+      "source_location": "Changes to This Policy"
+    }
+  ]
+}
+
+
+}

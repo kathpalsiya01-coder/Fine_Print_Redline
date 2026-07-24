@@ -1,0 +1,188 @@
+{
+  "policy_01_spotify": {
+    "flags": [
+      { "category": "data_sale", "quote": "'sharing or selling' for purposes of cross-context behavioural advertising", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "We will only disclose the following personal data with those outlined in the table below", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "To receive news or promotional offers from artists, record labels or other partners.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "We disclose certain User Data and Usage Data to these partners where necessary to:", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "Our partners may also combine the personal data we disclose to them with other data they collect about you, e.g. your use of their services.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "we will need to disclose your name, email or other order details to our event partners", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "we disclose certain data, such as your IP address, to the podcast hosting platforms", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "we may transfer your personal data to a successor or affiliate as part of that transaction", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "we may process and share your personal data to comply with a request from courts, authorities, parties to litigation, or other authorized third parties", "risk_level": "risky" }
+    ],
+    "suppressedHallucinations": []
+  },
+
+  "policy_02_netflix_experience": {
+    "flags": [
+      { "category": "data_sale", "quote": "We might share your information among the Netflix family of companies (http://netflix.com/corporateinfo) as needed for data processing and storage, providing customer support, content development, and for other purposes described in the Use of Information Section of this document.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "We might use other companies, agents or contractors (\"Experience Providers\") to perform services on our behalf or to help us to provide this Experience to you.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "We and our Experience Providers may disclose and otherwise use information where we or they reasonably believe such disclosure is needed to (a) satisfy any applicable law, regulation, legal process, or governmental request, (b) enforce these Terms, including investigation of potential violations thereof, (c) detect, prevent, or otherwise address illegal or suspected illegal activities, security or technical issues, or (d) protect against harm to the rights, property or safety of Netflix, our content partners, users or the public, as required or permitted by law.", "risk_level": "standard" },
+      { "category": "vague_retention", "quote": "We may retain information as required or permitted by applicable laws and regulations, including to fulfill the purposes described in these Terms.", "risk_level": "standard" },
+      { "category": "broad_license", "quote": "By interacting with this Experience, you grant the Netflix entity that provides you with access to this Experience (Netflix, Inc. or Netflix International B.V.), its affiliates and respective successors and assigns and anyone authorized by any of them (collectively, \"Netflix\"), the irrevocable, perpetual, worldwide, non-exclusive right to record, depict, and/or portray you and use, and grant to others the right, but not the obligation, to record, depict, and/or portray you and use, your actual or simulated likeness, name, photograph, voice, actions, etc. in connection with the development, production, distribution, exploitation, advertising, promotion and publicity of this Experience, in all media, now known and later devised, and all languages, formats, versions, and forms related to such Experience without compensation to you or any other individual, unless prohibited by law.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "If, in the course of sharing information, we transfer personal information to countries outside your region, we will take steps to ensure that the information is transferred in accordance with these Terms and in accordance with the applicable laws on data protection.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "We disclose the categories of CCPA personal information noted in the Collection and Use of Information section of these Terms", "risk_level": "risky" },
+      { "category": "broad_license", "quote": "create derivative works from, offer for sale, or use content and information contained on or obtained from or through the Experience without express written permission from Netflix and its licensors", "risk_level": "standard" },
+      { "category": "unilateral_change", "quote": "If you do not accept these Terms and/or any updates to these Terms, please do not use this Experience", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "We disclose these categories of information for business purposes to the following categories of third parties: Experience Providers, the Netflix family of companies, an entity engaged in a business transfer, law enforcement, courts, governments and regulatory agencies.", "risk_level": "risky" }
+    ],
+    "suppressedHallucinations": []
+  },
+
+  "policy_03_instagram": {
+    "flags": [
+      { "category": "data_sale", "quote": "sharing or selling for purposes of cross-context behavioural advertising", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "We will only disclose the following personal data with those outlined in the table below", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "To receive news or promotional offers from artists, record labels or other partners.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "We disclose certain User Data and Usage Data to these partners where necessary to:", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "Our partners may also combine the personal data we disclose to them with other data they collect about you, e.g. your use of their services.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "we will need to disclose your name, email or other order details to our event partners", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "we disclose certain data, such as your IP address, to the podcast hosting platforms", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "we may transfer your personal data to a successor or affiliate as part of that transaction", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "we may process and share your personal data to comply with a request from courts, authorities, parties to litigation, or other authorized third parties", "risk_level": "risky" }
+    ],
+    "suppressedHallucinations": []
+  },
+
+
+  "policy_04_slack": {
+    "flags": [
+      {
+        "category": "data_sale","quote": "Slack may receive data about organisations, industries, lists of companies that are customers, website visitors, marketing campaigns and other matters related to our business from parent corporation(s), affiliates and subsidiaries, our partners or others that we use to make our own information better or more useful.","risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "This data may be combined with Other Information that we collect and might include aggregate-level data, such as which IP addresses correspond to postcodes or countries.",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "Once enabled, the provider of a Third-Party Service may share certain information with Slack.",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "to access, preserve or disclose certain information if there is a valid legal request from a regulator, law enforcement or others.",
+        "risk_level": "standard"
+      },
+      {
+        "category": "data_sale",
+        "quote": "Share information with others, including law enforcement, and to respond to legal requests.",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "Slack may share and disclose Information in accordance with a Customer’s instructions and with appropriate consent, including any applicable terms in the Customer Agreement and the Customer’s use of Services functionality and in compliance with applicable law and legal process.",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "Customers determine their own policies and practices for the sharing and disclosure of Information to third parties.",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "We may engage third-party companies or individuals as service providers or business partners to process Information and support our business. These third parties may, for example, provide virtual computing and storage services, assist Slack with verifying Owners and Customers, or we may share business information to develop strategic partnerships with Third-Party Service providers to support our common customers. In this respect, depending on the Third-Party Service provided, Slack may share your Information.",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "When Third-Party Services are enabled by a Customer or an Authorised User, Slack may share Information with Third-Party Services.",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "If you attend an event or webinar organised by Slack, we may share your profile and organisational information with the event or webinar sponsors when you register, have your badge scanned or join a breakout room.",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "If Slack engages in a merger, acquisition, bankruptcy, dissolution, reorganisation, sale of some or all of Slack’s assets or stock, financing, public offering of securities, acquisition of all or a portion of our business, a similar transaction or proceeding, or steps in contemplation of such activities, some or all of the Information described in the ‘Information we collect and receive’ section may be shared or transferred, subject to standard confidentiality arrangements.",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "We may disclose or use aggregated or de-identified Information for any purpose.",
+        "risk_level": "standard"
+      },
+      {
+        "category": "data_sale",
+        "quote": "For example, we may share aggregated or de-identified Information with prospects or partners for business or research.",
+        "risk_level": "standard"
+      },
+      {
+        "category": "data_sale",
+        "quote": "Slack may share Information with third parties when we have consent to do so or as otherwise permitted in this Privacy Policy.",
+        "risk_level": "standard"
+      },
+      {
+        "category": "vague_retention",
+        "quote": "Slack may retain Other Information pertaining to you for as long as necessary for the purposes described in this Privacy Policy",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "Slack will transfer your Personal Data to facilitate the provision of the Services.",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "California law requires that we detail the categories of personal information that we collect and disclose for certain ‘business purposes’, such as to service providers that assist us with securing our services or marketing our products, and to such other entities as described in earlier sections of this Privacy Policy.",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "we collect the following categories of personal information from you, your employer, data analytics providers, data brokers and Third-Party Services for our business purposes",
+        "risk_level": "risky"
+      },
+      {
+        "category": "data_sale",
+        "quote": "We may also share personal information (in the form of identifiers and Internet activity information) with third-party advertisers for the purposes of targeting advertisements on non-Slack websites, applications and services.",
+        "risk_level": "risky"
+      }
+    ],
+    "suppressedHallucinations": []
+  },
+
+  "policy_15_reddit": {
+    "flags": [
+      { "category": "data_sale", "quote": "We don't sell your personal data to third parties, including data brokers.", "risk_level": "standard" },
+      { "category": "broad_license", "quote": "By using the Services, you are directing us to share this information publicly and freely.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "Reddit allows moderators to access Reddit content and information using moderator bots and tools. Reddit also allows other third parties to access Reddit public content and information using Reddit's developer services, including Reddit Embeds, our APIs, Developer Platform, and similar technologies.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "We limit third-party access to this content and aggregate information (for example, voting ratios) before sharing.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "We also require third parties to pay licensing fees for access to larger quantities of content and information.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "We may receive information about you from other sources, including from other users and third parties, and combine that information with the other information we have about you.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "For example, we may receive demographic or interest information about you from third parties, including advertisers (such as the fact that an advertiser is interested in showing you an ad), and combine it with data you have provided to Reddit, using a common account identifier such as a hash of an email address or a mobile-device ID.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "Linking services may also cause the other service to send us information about your account with that service.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "For example, if you sign in to Reddit with a third-party identity provider, that provider may share an email address with us.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "We also may receive information about you, including log and usage data and cookie information, from third-party sites that integrate our Services, including our embeds and advertising technology or app store APIs.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "Reddit may make information about your company public to comply with applicable law.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "if an advertiser incorporates Reddit's ad technology, Reddit may receive limited information about your activity on the advertiser's site or app, such as whether you bought something from the advertiser.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "This additional information is used and shared with our third-party payment and compliance providers to determine your eligibility to participate in the applicable Reddit Program, facilitate payments, and comply with law.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "With linked services. If you link your Reddit account with a third-party service, Reddit will share the information you authorize with that third-party service.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "With your consent. We may share information about you with your consent or at your direction.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "With our service providers. We may share information with vendors, consultants, and other service providers who need access to such information to carry out work for us.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "third-party ad serving and measurement providers who help us and advertisers serve relevant ads and measure the performance of ads (by disclosing information such as cookie IDs, your IP address, and/or a hashed version of your email; these third parties may combine that information with other information they already have about you to provide services to Reddit)", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "With our affiliates. We may share information between and among Reddit, and any of our parents, affiliates, subsidiaries, and other companies under common control and ownership to provide, maintain, and improve the Services.", "risk_level": "standard" },
+      { "category": "vague_retention", "quote": "We store the information we collect for as long as it is necessary for the purpose(s) for which we originally collected it.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "We may share information about you that has been aggregated or anonymized such that it cannot reasonably be used to identify you.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "You may opt out of us using information we collect from third parties, including advertising partners, to personalize the ads you see on and off Reddit.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "We may also retain certain information about you for legitimate business purposes and/or if we believe doing so is in accordance with, or as required by, any applicable law.", "risk_level": "standard" },
+      { "category": "vague_retention", "quote": "We may also retain certain information about you for legitimate business purposes and/or if we believe doing so is in accordance with, or as required by, any applicable law.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "we may transfer it to our affiliates, service providers, and other third parties located in various countries depending on factors such as the locations of our users and operational needs.", "risk_level": "risky" },
+      { "category": "forced_arbitration", "quote": "In some situations, the DPF Framework gives you the right to invoke binding arbitration. You can do this to resolve complaints not resolved by other means, as described in Annex I to the DPF framework.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "In accordance with the DPF, Reddit, Inc., is also liable for onward transfers to third parties that process personal information in a way that does not follow the DPF unless Reddit, Inc., was not responsible for the event giving rise to any alleged damage.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "the categories of third parties with whom we share that information and the purpose for sharing that information in the \"How We Share Your Information\" section.", "risk_level": "risky" },
+      { "category": "data_sale", "quote": "You can opt out of the sharing of your personal information with third-party partners, used to measure the effectiveness of Reddit's advertisements on other platforms by toggling the \"Ads off Reddit\" setting to off in your privacy preferences.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "Information on the sharing of your personal data.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "Portability of personal data to a third party.", "risk_level": "standard" },
+      { "category": "data_sale", "quote": "If your personal information is shared with corporate affiliates or third-party service providers outside of Brazil, we will implement the necessary safeguards to uphold an adequate level of data protection for the period necessary to fulfill the purposes described in our Privacy Policy.", "risk_level": "risky" },
+      { "category": "unilateral_change", "quote": "By continuing to use our Services after Privacy Policy changes go into effect, you agree to be bound by the revised policy.", "risk_level": "risky" },
+      { "category": "vague_retention", "quote": "for the period necessary to fulfill the purposes described in our Privacy Policy", "risk_level": "risky" }
+    ],
+    "suppressedHallucinations": [
+      { "category": "unknown", "quote": "2 suppressed on final run — international_data_transfers category (invalid schema, see FINDINGS.md) and one other, exact text not captured", "risk_level": "unknown" }
+    ]
+  }
+}

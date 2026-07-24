@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Fine-Print Redline",
+  "version": "1.0.0",
+  "description": "Flags risky clauses in Terms of Service / Privacy Policies with cited quotes.",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Fine-Print Redline"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/extract-policy.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
